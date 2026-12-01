@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 // MCP stdio entrypoint (PLAN.md §2 server/ tree + §7 line 118): registers the tools, maps tool args -> core calls.
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js"; // v1.32.1 pinned; registerTool is current API, tool() deprecated (§ lines 9-10 verified against dist typings)
 import { CallToolResult } from "@modelcontextprotocol/sdk/types.js";

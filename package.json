@@ -2,11 +2,25 @@
   "name": "ssh-mcp",
   "version": "0.1.0",
   "description": "MCP server: persistent OpenSSH sessions with local-tool-equivalent remote file/exec tools",
+  "license": "MIT",
+  "bin": {
+    "ssh-mcp": "dist/src/server/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/giftofsky/ssh-mcp.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "packageManager": "pnpm@11.20.0",
   "dependencies": {
     "@modelcontextprotocol/sdk": "1.32.1",
-    "@types/node": "24.10.4",
-    "typescript": "5.6.3",
     "zod": "^3"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.4",
+    "typescript": "5.6.3"
   },
   "scripts": {
     "build": "tsc -p .",

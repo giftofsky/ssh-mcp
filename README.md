@@ -30,13 +30,13 @@ Build once first (`pnpm build`), then point the harness at the compiled entrypoi
 opencode (`opencode.json`) — `<REPO>` = this repo's absolute root:
 
 ```json
-{ "mcp": { "ssh-jmcp": { "type": "local", "command": ["<ABS node.exe>", "<REPO>/dist/src/server/index.js"] } } }
+{ "mcp": { "ssh-mcp": { "type": "local", "command": ["<ABS node.exe>", "<REPO>/dist/src/server/index.js"] } } }
 ```
 
 Claude Desktop (`claude_desktop_config.json`):
 
 ```json
-{ "mcpServers": { "ssh-jmcp": { "command": "<ABS node.exe>", "args": ["<REPO>/dist/src/server/index.js"] } } }
+{ "mcpServers": { "ssh-mcp": { "command": "<ABS node.exe>", "args": ["<REPO>/dist/src/server/index.js"] } } }
 ```
 
 ## Usage flow
